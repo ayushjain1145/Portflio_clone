@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>New pro</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+		<style>
+			body{
+				margin:0px;
+			}
+			nav{
+				height:50px;
+				border:1px solid red;
+				margin:20px 0px 0px 0px;
+				display:grid;
+				grid-template-columns:100px 550px 500px;
+				justify-content:space-around;
+				position:sticky;
+				top:0px;
+				z-index:2px;
+				background-color:white;
+			}
+			.logo{
+				height:39px;
+				border:0px solid red;
+				margin:5px 0px 0px 0px ;
+			}
+			.Bus_name{
+				font-size:22px;
+				font-family:arial, sans-sarif;
+				margin:10px 0px 0px 0px; 
+				display:inline-block;
+			}
+			.select{
+				height:39px;
+				width:90%;
+				border:1px solid black;
+				border-radius:5px;
+			}
+			.option{
+				font-size:22px;
+				font-family:arial, sans-sarif;
+				text-align:center;
+				margin:10px 0px 0px 0px;
+				word-spacing:25px;
+			}
+			.sel_op{
+				height:50px;
+				border:1px solid lightgrey;
+				margin:20px 0px 0px 0px;
+				display:grid;
+				grid-template-columns:130px 130px 130px 130px;
+				justify-content:space-around;
+				align-content:space-around;
+			}
+			.col{
+				height:35px;
+				border:1px solid grey;
+				border-radius:10px;
+				font-size:18px;
+				font-family:arial, sans-sarif;
+				line-height:35px;
+				text-align:center;
+			}
+			.hid_op{
+				height:250px;
+				width:200px;
+				border:3px solid #F5F5F5;
+				background-color:white;
+				border-radius:10px;
+				display:none;
+				margin:0px 0px 0px -20px;
+			}
+			.col:hover .hid_op{
+				display:block;
+			}
+			list{
+				font-size:18px;
+				font-family:arial, sans-sarif;
+				text-align:left;
+			}
+			.produts{
+				height:500px;
+				width:90%;
+				margin:50px auto 50px;
+				border:0px solid red;
+				border-radius:20px;
+			}
+			.h6{
+				font-size:26px;
+				font-family:arial, sans-sarif;
+				margin:39px 0px 0px 50px;
+			}
+			.pro_box{
+				height:350px;
+				width:100%;
+				border:1px solid red;
+				border-radius:20px;
+				margin:20px auto 0px;
+				display:grid;
+				grid-template-columns:280px 280px 280px 280px;
+				justify-content:space-around;
+				align-content:space-around;
+			}
+			.pro{
+				height:320px;
+				border:1px solid pink;
+				border-radius:20px;
+			}
+			.pro_im{
+				height:200px;
+				border-bottom:1px solid grey;
+				border-radius:20px 20px 0px 0px;
+			}
+			.img_pro{
+				height:100%;
+				width:100%;
+				border-radius:20px 20px 0px 0px;
+			}
+		</style>
+	</head>
+	
+	<body>
+		<nav>
+			<div class="logo">
+				<span class="Bus_name">Lucky</span>
+			</div>
+			<div class="logo">
+				<select class="select">
+					<option>Game</option>
+					<option>game</option>
+					<option>flash</option>
+				</select>		
+			</div>
+			<div class="logo">
+				<p class="option">Home Login About cart order</p>
+			</div>
+		</nav>
+		
+		<main>
+			<section>
+				<div class="sel_op">
+					<div class="col">Boys <i class="ri-arrow-down-s-fill"></i>
+						<div class="hid_op">
+							<list>
+								<ul>
+									<li>T-shirts</li>
+									<li>Shirts</li>
+									<li>Pants</li>
+									<li>Shorts</li>
+									<li>Codsets</li>
+									<li>Undergarments</li>
+								</ul>
+							</list>
+						</div>
+					</div>
+					<div class="col">Girls <i class="ri-arrow-down-s-fill"></i>
+						<div class="hid_op">
+							<list>
+								<ul>
+									<li>T-shirts</li>
+									<li>Shirts</li>
+									<li>Pants</li>
+									<li>Shorts</li>
+									<li>Codsets</li>
+									<li>Undergarments</li>
+								</ul>
+							</list>
+						</div>
+					</div>
+					<div class="col">Boon Bayes <i class="ri-arrow-down-s-fill"></i>
+						<div class="hid_op">
+							<list>
+								<ul>
+									<li>Dresses</li>
+									<li>T-Shirts</li>
+									<li>Pants</li>
+									<li>Shorts</li>
+									<li>Drysheets</li>
+									<li>Undergarments</li>
+								</ul>
+							</list>
+						</div>
+					</div>
+					<div class="col">Teen Age <i class="ri-arrow-down-s-fill"></i>
+						<div class="hid_op">
+							<list>
+								<ul>
+									<li>T-shirts</li>
+									<li>Shirts</li>
+									<li>Pants</li>
+									<li>Shorts</li>
+									<li>Undergarments</li>
+								</ul>
+							</list>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<section>
+				<div class="produts">
+					<h6 class="h6">T-shirts</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51IwSK4HGkL._AC_UL320_.jpg" class="img_pro">
+							</div>
+						</div>
+						<div class="pro"></div>
+						<div class="pro"></div>
+						<div class="pro"></div>
+					</div>
+				</div>
+				
+			</section>
+		</main>
+	</body>
+</html>	
