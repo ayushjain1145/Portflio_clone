@@ -9,14 +9,14 @@
 			}
 			nav{
 				height:50px;
-				border:1px solid red;
+				border:0px solid red;
 				margin:20px 0px 0px 0px;
 				display:grid;
 				grid-template-columns:100px 550px 500px;
 				justify-content:space-around;
 				position:sticky;
 				top:0px;
-				z-index:2px;
+				z-index:2;
 				background-color:white;
 			}
 			.logo{
@@ -51,6 +51,8 @@
 				grid-template-columns:130px 130px 130px 130px;
 				justify-content:space-around;
 				align-content:space-around;
+				position:sticky;
+				top:3%;
 			}
 			.col{
 				height:35px;
@@ -60,6 +62,8 @@
 				font-family:arial, sans-sarif;
 				line-height:35px;
 				text-align:center;
+				background-color:white;
+				z-index:2;
 			}
 			.hid_op{
 				height:250px;
@@ -79,11 +83,15 @@
 				text-align:left;
 			}
 			.produts{
-				height:500px;
+				height:820px;
 				width:90%;
 				margin:50px auto 50px;
 				border:0px solid red;
 				border-radius:20px;
+			}
+			.exp{
+				height:450px;
+				border:0px solid red;
 			}
 			.h6{
 				font-size:26px;
@@ -93,18 +101,20 @@
 			.pro_box{
 				height:350px;
 				width:100%;
-				border:1px solid red;
+				border:0px solid red;
 				border-radius:20px;
 				margin:20px auto 0px;
 				display:grid;
 				grid-template-columns:280px 280px 280px 280px;
 				justify-content:space-around;
 				align-content:space-around;
+				background-color:#F4F0EB;
 			}
 			.pro{
 				height:320px;
-				border:1px solid pink;
+				border:0px solid #8FA28A;
 				border-radius:20px;
+				background-color:#FFFAF3;
 			}
 			.pro_im{
 				height:200px;
@@ -115,6 +125,34 @@
 				height:100%;
 				width:100%;
 				border-radius:20px 20px 0px 0px;
+			}
+			.pro_prize{
+				font-size:15px;
+				font-family:arial, sans-sarif;
+				margin:10px 0px 0px 12px;
+				line-height:20px;
+			}
+			.prize{
+				font-size:20px;
+				font-family:arial, sans-sarif;
+				margin:5px 0px 0px 20px;
+			}
+			.off{
+				font-size:16px;
+				font-family:arial, sans-sarif;
+				margin:0px 10px;
+			}
+			.Add_cart{
+				height:28px;
+				width:69%;
+				border:0px solid red;
+				border-radius:20px;
+				margin:5px auto 0px;
+				font-size:16px;
+				font-family:arial, sans-sarif;
+				text-align:center;
+				line-height:28px;
+				background-color:#EC5F0A;
 			}
 		</style>
 	</head>
@@ -204,15 +242,156 @@
 					<div class="pro_box">
 						<div class="pro">
 							<div class="pro_im">
-								<img src="https://m.media-amazon.com/images/I/51IwSK4HGkL._AC_UL320_.jpg" class="img_pro">
+								<img src="https://m.media-amazon.com/images/I/61ZCvOL-uzL._SY741_.jpg" class="img_pro">
 							</div>
+							<p class="pro_prize">Boys Cotton Round Nack Huff Slevve T-shirt</p>
+							<p class="prize"><del>₹ 239</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
 						</div>
-						<div class="pro"></div>
-						<div class="pro"></div>
-						<div class="pro"></div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/81Gm+JxXTbL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton  Coller Huff Slevve Plain-Regular Fit T-shirt</p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/715aX3FFGuL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Round Nack Full Slevve Printed T-shirt</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71QxX0JJ5kL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Hooded Sweatshirt Printed T-shirt</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+					
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51XtNhrENjL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Kangaroo Pocket and Drawstring Hood T-shirt</p>
+							<p class="prize"><del>₹ 289</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61emXWmOaJL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Winter Wear Cotton  High Neck Full T-shirt</p>
+							<p class="prize"><del>₹ 159</del> ₹ 119 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71AaGinMgTL._SY741_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys BABA AND BABY Kids Highneck Turtle Neck  T-shirt</p>
+							<p class="prize"><del>₹ 289</del> ₹ 219 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61NuA6w8rWL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys kiddeo Boys Full Sleeve Regular Fitt Printed T-shirt</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
 					</div>
 				</div>
-				
+			</section>
+			
+			<section>
+				<div class="produts exp">
+					<h6 class="h6">Shirts</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71A860i5sNL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Solid Casual Half Sleeves Shirtt</p>
+							<p class="prize"><del>₹ 389</del> ₹ 319 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71B-4QxtVIL._SY741_.jpg"" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton  Coller Huff Slevve Plain-Regular Fit T-shirt</p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/81mIVZx557L._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Round Nack Full Slevve Printed T-shirt</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61hTlu5t-fL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Hooded Sweatshirt Printed T-shirt</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<section>
+				<div class="produts exp">
+					<h6 class="h6">Pants</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/81fAEw5Ba6L._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Kuchipoo Boys Regular Fit Track Pants - Pack of 2</p>
+							<p class="prize"><del>₹ 99</del> ₹ 119 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61FowPruafL._SX569_.jpg"" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys simple strets Athletic Track Bottoms - Pack of 2</p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/81mIVZx557L._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Round Nack Full Slevve Printed T-shirt</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61hTlu5t-fL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Boys Cotton Hooded Sweatshirt Printed T-shirt</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
 			</section>
 		</main>
 	</body>
