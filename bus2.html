@@ -13,8 +13,8 @@
 			}
 			nav{
 				height:50px;
-				border:0px solid red;
-				margin:20px 0px 0px 0px;
+				border:1px solid orange;
+				margin:0px 0px 0px 0px;
 				display:grid;
 				grid-template-columns:100px 550px 500px;
 				justify-content:space-around;
@@ -27,6 +27,34 @@
 				height:39px;
 				border:0px solid red;
 				margin:5px 0px 0px 0px ;
+			}
+			
+			.anm{
+				height:39px;
+				border:1px solid red;
+				margin:5px 0px 0px 0px;
+				display:grid;
+				grid-template-columns:auto auto auto auto auto;
+				justify-content:evenly;
+			}
+			.nam{
+				height:80%;
+				border:1px solid red;
+				text-align:center;
+				font-size:20px;
+				font-family:arial, sans-sarif;
+				padding-Top:10px;
+			}
+			
+			
+			.inp{
+				width:86%;
+				height:26px;
+				border-radius:20px 0px 00px 20px;
+				padding:5px;
+				border:1px solid gray;
+				font-size:18px;
+				outline:none;
 			}
 			.Bus_name{
 				font-size:22px;
@@ -162,23 +190,34 @@
 				color:black;
 				text-decoration:none;
 			}
+			.foot{
+				height:300px;
+				background-color:black;
+				color:white;
+				margin:20px 0px 0px 0px;
+				
+			}
 		</style>
 	</head>
 	
 	<body id="home">
 		<nav>
 			<div class="logo">
-				<span class="Bus_name">Lucky</span>
+				<span class="Bus_name"><i>Lucky</i></span>
 			</div>
 			<div class="logo">
-				<select class="select">
-					<option>Game</option>
-					<option>game</option>
-					<option>flash</option>
-				</select>		
+				<input class="inp" type="text" placeholder="Search products and baby's clooth">
+			
 			</div>
-			<div class="logo">
-				<p class="option"><a href="#home" class="an">Home</a> Login About cart order</p>
+			<div class="anm">
+				<!-- <p class="option"><a href="#home" class="an">Home</a></p> -->
+				<div class="nam">
+					<a href="#home" class="an">Home</a>
+				</div>
+				<div class="nam"><a href="#home" class="an">Cart</a></div>
+				<div class="nam"><a href="#home" class="an">Login</a></div>
+				<div class="nam"><a href="#home" class="an">About</a></div>
+				<div class="nam"><a href="#home" class="an">Delivery</a></div>
 			</div>
 		</nav>
 		
@@ -212,16 +251,17 @@
 							</list>
 						</div>
 					</div>
-					<div class="col">Boon Bayes <i class="ri-arrow-down-s-fill"></i>
+					<div class="col">Born Bayes <i class="ri-arrow-down-s-fill"></i>
 						<div class="hid_op">
 							<list>
 								<ul>
-									<li>Dresses</li>
-									<li>T-Shirts</li>
-									<li>Pants</li>
-									<li>Shorts</li>
-									<li>Drysheets</li>
-									<li>Undergarments</li>
+									<a href="#bde" class="an"><li>Baby Dresses</li></a>
+									<a href="#bcap" class="an"><li>Baby Caps</li></a>
+									<a href="#bpant" class="an"><li>Baby Pants</li></a>
+									<a href="#bglo" class="an"><li>Babyn Gloves Sets</li></a>
+									<a href="#bdry" class="an"><li>Drysheets</li></a>
+									<a href="#brom" class="an"><li>Baby rompers</li></a>
+									
 								</ul>
 							</list>
 						</div>
@@ -686,7 +726,7 @@
 						</div>
 						<div class="pro">
 							<div class="pro_im">
-								<img src="https://m.media-amazon.com/images/I/91EaUx0p27L._SX569_.jpg" class="img_pro">
+								<img src="https://m.media-amazon.com/images/I/41R-TfCuGBL._AC_UL320_.jpg" class="img_pro">
 							</div>
 							<p class="pro_prize"> Girls Clothing Set , Full Sleeve Printed T-Shirt & Pant Set</p>
 							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
@@ -713,6 +753,207 @@
 				
 			</section>
 			
+			<section>
+				<div class="produts exp" id="bde">
+					<h6 class="h6">Born Baby Dresses</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71ZzBeFohVS._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Unisex Baby Cotton Solid Clothing Gift Set Pack of 1</p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51+mfs0VK0L._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">boys Regular Fit Half Sleeves Collar Neck Cotton Shirt Bow Suspender </p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61s9JHGdE8L._SY741_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Girls Cotton Printed T-Shirts Full Sleeve Round Neck (Pack of 2)</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71u1nM1HThL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Girls Regular Fit Half Sleeves Peter Pan Collar Cotton Knee Length Frock</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="produts exp" id="bcap">
+					<h6 class="h6">Born Baby Caps</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/713IQlMpvwL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">BUMZEE Girls Cotton Bonet Cap Pack of 2</p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/611SHQDw-JL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">BUMZEE Boys Cotton Cap with Ear Flap Pack of 2 </p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61LfT9nMmiL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">BUMZEE Girls Cotton Monkey Cap Pack of 2</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61yTQsA7V8L._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Knitted Beret Hat New Born Baby Caps for Born 6-12 Months Winter </p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="produts exp" id="bglo" id="bdry">
+					<h6 class="h6">Born Baby Gloves sets</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/7132qbacdPL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">New Born Baby Cotton Gloves, Cap & Mittens Combo Set</p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51Bboqz3EeL._SY300_SX300_QL70_FMwebp_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">5 Pairs Baby Socks for Boys & Girls, Cotton Mid-Calf Socks, Winter Socks </p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/712dY7mKRGL._SL1163_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">BUMZEE Girls Cotton Monkey Cap Pack of 2</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71oxBD+uxkL._SY741_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Kids Warm Woolen Winter Ankle Socks for Baby - Thick Terry Towe </p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="produts exp" id="bpant">
+					<h6 class="h6">Born Baby Pants sets</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61BC6lOrBOL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">New Born Baby Cotton Pajama Pants with All Over Print Set</p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/81kIxIU6qtL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">New Born Baby minicult Cotton Track Pant for Boys Printed </p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71601s9PKwL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Baby  Girls Cotton Pajamas Pants Soft Breathable Combo Pack</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/41kck3Q0QfL.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Baby Girls Jogger Multicolour Animal Print Pack of 6</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+				
+				
+				<div class="produts exp" id="brom">
+					<h6 class="h6">Born Baby rompers</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61x8C7UwSvL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Cotton White Jumpsuit, Unisex Baby Kids Romper, Full Sleeves, </p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/511kA-pDRoL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">New Born Baby Mix Animal Theme Months Text Printed,  romper</p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51kiP5fJlgL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Baby  Girls Cotton Pajamas Pants Soft Breathable Combo Pack</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/41SzBqo93IL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Baby Girls Jogger Multicolour Animal Print Pack of 6</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>
+			</section>	
 		</main>
+
+		<footer>
+			<div class="foot"></div>
+		</footer>
 	</body>
 </html>	
