@@ -12,11 +12,12 @@
 				margin:0px;
 			}
 			nav{
-				height:50px;
-				border:1px solid orange;
+				height:59px;
+				border-bottom:0px solid gray;
+				box-shadow:0px 3px 9px gray;
 				margin:0px 0px 0px 0px;
 				display:grid;
-				grid-template-columns:100px 550px 500px;
+				grid-template-columns:100px 500px 500px;
 				justify-content:space-around;
 				position:sticky;
 				top:0px;
@@ -25,36 +26,53 @@
 			}
 			.logo{
 				height:39px;
-				border:0px solid red;
-				margin:5px 0px 0px 0px ;
+				border:1px solid gray;
+				margin:9px 0px 0px 0px ;
+				border-radius:20px;
 			}
 			
 			.anm{
-				height:39px;
-				border:1px solid red;
+				height:100%;
+				border:0px solid red;
 				margin:5px 0px 0px 0px;
 				display:grid;
 				grid-template-columns:auto auto auto auto auto;
 				justify-content:evenly;
 			}
 			.nam{
-				height:80%;
-				border:1px solid red;
+				height:100%;
+				border:0px solid red;
 				text-align:center;
 				font-size:20px;
 				font-family:arial, sans-sarif;
-				padding-Top:10px;
 			}
-			
-			
+			.ico{
+				font-size:26px;
+			}
 			.inp{
-				width:86%;
-				height:26px;
-				border-radius:20px 0px 00px 20px;
+				width:89.6%;
+				height:28px;
+				border-radius:19px 0px 00px 19px;
 				padding:5px;
 				border:1px solid gray;
 				font-size:18px;
 				outline:none;
+			}
+			.sear{
+				height:32px;
+				width:40px;
+				border:1px solid gray;
+				border-radius:0px 20px 20px 0px;
+				position:absolute;
+				top:0px;
+				left:50.6%;
+				margin-top:10px;
+				text-align:center;
+				font-size:22px;
+				padding-top:6px;
+			}
+			.sear:hover{
+				background-color:orange;
 			}
 			.Bus_name{
 				font-size:22px;
@@ -77,7 +95,7 @@
 			}
 			.sel_op{
 				height:50px;
-				border:1px solid lightgrey;
+				border:0px solid lightgrey;
 				margin:20px 0px 0px 0px;
 				display:grid;
 				grid-template-columns:130px 130px 130px 130px;
@@ -96,6 +114,19 @@
 				text-align:center;
 				background-color:white;
 				z-index:2;
+				transition:transform 2s;
+				transition-timing-function:linear;
+				transition-duration:1s;
+			}
+			.ro{
+				color:red;
+				transition:transform 1s;
+				transition-timing-function:linear;
+				transition-duration:1s;
+			}
+			.ro:hover{
+				 transform:rotatex(260deg);
+				 color:black;
 			}
 			.hid_op{
 				height:250px;
@@ -202,29 +233,29 @@
 	
 	<body id="home">
 		<nav>
-			<div class="logo">
-				<span class="Bus_name"><i>Lucky</i></span>
+			<div class="logo" style="border:0px;">
+				<span class="Bus_name"><i class="ri-t-shirt-2-line"></i><i>Fashion</i></span>
 			</div>
 			<div class="logo">
 				<input class="inp" type="text" placeholder="Search products and baby's clooth">
 			
 			</div>
 			<div class="anm">
-				<!-- <p class="option"><a href="#home" class="an">Home</a></p> -->
 				<div class="nam">
-					<a href="#home" class="an">Home</a>
+					<a href="#home" class="an"><i class="ri-home-4-line ico"></i><br>Home</a>
 				</div>
-				<div class="nam"><a href="#home" class="an">Cart</a></div>
-				<div class="nam"><a href="#home" class="an">Login</a></div>
-				<div class="nam"><a href="#home" class="an">About</a></div>
-				<div class="nam"><a href="#home" class="an">Delivery</a></div>
+				<div class="nam"><a href="#home" class="an"><i class="ri-shopping-cart-2-line ico"></i><br>Cart</a></div>
+				<div class="nam"><a href="#home" class="an"><i class="ri-translate-2 ico"></i><br>Language</a></div>
+				<div class="nam"><a href="#home" class="an"><i class="ri-info-card-line ico"></i><br>About</a></div>
+				<div class="nam"><a href="#home" class="an"><i class="ri-truck-line ico"></i><br>Delivery</a></div>
 			</div>
+			<div class="sear"><i class="ri-search-ai-2-line"></i></div>
 		</nav>
 		
 		<main>
 			<section>
 				<div class="sel_op" >
-					<div class="col">Boys <i class="ri-arrow-down-s-fill"></i>
+					<div class="col">Boys <i class="ri-arrow-down-s-fill ro"></i>
 						<div class="hid_op">
 							<list>
 								<ul>
@@ -950,6 +981,47 @@
 					</div>
 				</div>
 			</section>	
+			
+			<section>
+				<div class="produts exp" id="bde">
+					<h6 class="h6">Teen Age Boys & Girls T-Shirt</h6>
+					
+					<div class="pro_box">
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61t1k9tlskL._SX569_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Cotton T Shirts for Men Stylish | Regular Fit | Graphic Printed Pack of 1</p>
+							<p class="prize"><del>₹ 299</del> ₹ 239 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/61PnnCco3DL._SY741_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Park Avenue Men Slim Fit Checks Pattern Pure Cotton Full Sleeves </p>
+							<p class="prize"><del>₹ 209</del> ₹ 159 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/51t7zZgA4CL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Girls Cotton Blend Oversized Fit Half Sleeve Printed Round Neck T-Shirt (Pack of 2)</p>
+							<p class="prize"><del>₹ 229</del> ₹ 199 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+						<div class="pro">
+							<div class="pro_im">
+								<img src="https://m.media-amazon.com/images/I/71OTpj9NCpL._SX679_.jpg" class="img_pro">
+							</div>
+							<p class="pro_prize">Girls Casual Floral Print Blouse Leaf Pattern Round Neck Button Front</p>
+							<p class="prize"><del>₹ 299</del> ₹ 259 <span class="off"><i class="ri-takeaway-line" style="color:#177FE5;font-size:23px;"></i> Free Delivery </p>
+								<div class="Add_cart">Add to Cart</div>
+						</div>
+					</div>
+				</div>	
+			</section>
 		</main>
 
 		<footer>
